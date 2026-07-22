@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison de Verda | Lüks & Butik Tasarım Studio</title>
+  
+  <!-- Google Fonts: Cinzel & Syne -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Syne"', 'sans-serif'],
+            serif: ['"Cinzel"', 'serif'],
+          },
+          colors: {
+            royalGreen: '#0B2B20',    // Derin ve Asil Zümrüt Yeşili
+            sageGreen: '#234E3E',     // Derin adaçayı yeşili
+            softSage: '#EBF2EE',      // Açık arka plan yeşili
+            warmCream: '#F7F5F0',     // Premium lüks krem
+            bronzeGold: '#C5A059',    // Bronz tonlu asil altın
+            deepText: '#0A1A14',      // Metin rengi
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Özel Parlayan Rozet Efekti */
+    .glow-badge {
+      background: linear-gradient(135deg, rgba(197, 160, 89, 0.15), rgba(11, 43, 32, 0.05));
+      border: 1px solid rgba(197, 160, 89, 0.4);
+      box-shadow: 0 0 15px rgba(197, 160, 89, 0.15);
+    }
+  </style>
+</head>
+<body class="bg-warmCream text-deepText font-sans antialiased overflow-x-hidden pb-16 md:pb-0">
+
+  <!-- ========================================================================= -->
+  <!-- SABİT WHATSAPP HIZLI SİPARİŞ BUTONU -->
+  <!-- ========================================================================= -->
+  <a href="https://wa.me/905555555555" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-700 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-110 group animate-bounce">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+    <span class="absolute right-16 bg-royalGreen text-warmCream text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-lg opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-md">Hızlı İletişim</span>
+  </a>
+
+  <!-- DUYURU BARI & NAVBAR -->
+  <div class="bg-royalGreen text-softSage text-center py-2 px-4 text-xs font-medium tracking-wide z-50 relative border-b border-bronzeGold/20">
+    <i class="fa-solid fa-gem text-bronzeGold mr-1.5"></i> 100 Adet ve Üzeri Tasarımlarda Kargo <span class="text-bronzeGold font-bold underline">HEDİYE!</span>
+  </div>
+
+  <header id="main-navbar" class="fixed top-8 left-0 right-0 z-40 transition-all duration-500 px-4 md:px-8">
+    <div class="max-w-7xl mx-auto bg-warmCream/70 backdrop-blur-md border border-bronzeGold/20 rounded-2xl py-3.5 px-6 flex items-center justify-between shadow-lg shadow-royalGreen/5 transition-all duration-300" id="navbar-container">
+      <a href="#" class="font-serif text-xl md:text-2xl font-bold tracking-wider text-royalGreen flex items-center gap-2">
+        MAISON DE VERDA
+      </a>
+      
+      <nav class="hidden md:flex items-center gap-8 text-xs font-semibold uppercase tracking-widest text-royalGreen/80">
+        <a href="#hero" class="hover:text-bronzeGold transition-colors duration-300">Ana Sayfa</a>
+        <a href="#katalog" class="hover:text-bronzeGold transition-colors duration-300">Koleksiyon</a>
+        <a href="#bilgilendirme" class="hover:text-bronzeGold transition-colors duration-300">Süreç & Kapora</a>
+        <a href="#sss" class="hover:text-bronzeGold transition-colors duration-300">SSS</a>
+      </nav>
+
+      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="bg-royalGreen text-warmCream hover:bg-bronzeGold hover:text-royalGreen text-xs font-bold uppercase tracking-wider py-2.5 px-6 rounded-xl shadow-md transition-all duration-300 hover:-translate-y-0.5 flex items-center gap-2">
+        <i class="fa-brands fa-instagram text-sm"></i> Takip Et
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO BÖLÜMÜ (Yeni Tasarım & Yenilenmiş Rozet) -->
+  <section id="hero" class="min-h-screen flex items-center pt-32 pb-20 px-4 md:px-8 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-softSage via-warmCream to-warmCream">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Sol İçerik (8 Kolon) -->
+      <div class="lg:col-span-7 space-y-6 md:space-y-8 text-center lg:text-left">
+        
+        <!-- YENİLENMİŞ IŞILTILI ROZET (GLOW BADGE) -->
+        <div class="inline-flex items-center gap-3 glow-badge px-4 py-2 rounded-full text-xs font-semibold tracking-widest uppercase text-royalGreen">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-bronzeGold opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-bronzeGold"></span>
+          </span>
+          <span>Atölye Tasarımı & Personalize Gifts</span>
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-royalGreen leading-[1.15]">
+          Unutulmaz Anlara <br>
+          <span class="italic font-normal text-bronzeGold">Kişiye Özel Dokunuşlar</span>
+        </h1>
+        
+        <p class="text-sm md:text-base text-deepText/75 max-w-xl mx-auto lg:mx-0 font-normal leading-relaxed">
+          Söz, nişan, düğün ve özel davetleriniz için el emeğiyle hazırlanan asil ve zamansız tasarım hediyelik koleksiyonumuzu keşfedin.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+          <a href="#katalog" class="w-full sm:w-auto text-center bg-royalGreen hover:bg-sageGreen text-warmCream font-semibold text-xs uppercase tracking-widest py-4 px-8 rounded-xl shadow-xl shadow-royalGreen/20 transition-all duration-300 hover:-translate-y-1">
+            Koleksiyonu Keşfet <i class="fa-solid fa-arrow-right-long ml-2"></i>
+          </a>
+          <a href="https://wa.me/905555555555" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center border border-royalGreen/20 bg-white/50 hover:bg-white text-royalGreen font-semibold text-xs uppercase tracking-widest py-4 px-8 rounded-xl transition-all duration-300 flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-base text-emerald-600"></i> Hızlı İletişim
+          </a>
+        </div>
+      </div>
+
+      <!-- Sağ Görsel Alanı: Mobilde Gizli (`hidden lg:block`), Desktop'ta Şık Kart Vitrini -->
+      <div class="hidden lg:block lg:col-span-5 relative">
+        <div class="relative w-full aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+          <img src="img/1.jpg" alt="Maison de Verda Konsept" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-royalGreen/80 via-transparent to-transparent flex items-end p-8">
+            <div class="text-warmCream space-y-1">
+              <p class="font-serif text-lg font-bold text-bronzeGold">Özel Üretim Atölye</p>
+              <p class="text-xs font-light text-softSage">%100 El Emeği & Kişiselleştirilebilir Tasarımlar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BİLGİLENDİRME KARTLARI -->
+  <section id="bilgilendirme" class="py-10 md:py-14 bg-royalGreen text-warmCream px-4 md:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="bg-sageGreen/40 border border-bronzeGold/20 p-5 rounded-2xl flex items-start gap-4">
+          <div class="bg-bronzeGold/20 text-bronzeGold p-3 rounded-xl shrink-0">
+            <i class="fa-solid fa-boxes-stacked text-xl"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-sm font-bold uppercase tracking-wider text-bronzeGold mb-1">Minimum Sipariş</h4>
+            <p class="text-xs text-softSage/80 font-light leading-relaxed">Özel konseptlerimizde minimum sipariş miktarı <strong>30 adettir</strong>.</p>
+          </div>
+        </div>
+
+        <div class="bg-sageGreen/40 border border-bronzeGold/20 p-5 rounded-2xl flex items-start gap-4">
+          <div class="bg-bronzeGold/20 text-bronzeGold p-3 rounded-xl shrink-0">
+            <i class="fa-solid fa-hand-holding-dollar text-xl"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-sm font-bold uppercase tracking-wider text-bronzeGold mb-1">%50 Kapora Mantığı</h4>
+            <p class="text-xs text-softSage/80 font-light leading-relaxed">Tasarımın üretime girmesi için %50 kapora alınır, kalan tutar kargoda tamamlanır.</p>
+          </div>
+        </div>
+
+        <div class="bg-sageGreen/40 border border-bronzeGold/20 p-5 rounded-2xl flex items-start gap-4">
+          <div class="bg-bronzeGold/20 text-bronzeGold p-3 rounded-xl shrink-0">
+            <i class="fa-solid fa-truck-fast text-xl"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-sm font-bold uppercase tracking-wider text-bronzeGold mb-1">Ücretsiz Kargo</h4>
+            <p class="text-xs text-softSage/80 font-light leading-relaxed"><strong>100 adet ve üzeri</strong> tüm siparişlerinizde kargo tarafımızdan karşılanır.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜRÜN KATALOĞU (Mobilde 2'şerli, Canlı Fiyat Değişimli Yapı) -->
+  <section id="katalog" class="py-16 md:py-24 px-2 md:px-8 max-w-7xl mx-auto">
+    <div class="text-center space-y-3 mb-10 md:mb-16">
+      <span class="text-[10px] md:text-xs font-bold tracking-widest text-bronzeGold uppercase block">Özel Tasarım Kataloğumuz</span>
+      <h2 class="font-serif text-2xl md:text-4xl font-bold text-royalGreen">Atölyemizden Çıkan Seçkin Eserler</h2>
+      <div class="w-16 h-[2px] bg-bronzeGold mx-auto mt-2"></div>
+    </div>
+
+    <!-- Filtre Butonları -->
+    <div class="flex flex-wrap items-center justify-center gap-2 mb-8 md:mb-12">
+      <button onclick="filterCategory('hepsi')" class="filter-btn active px-5 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider transition-all duration-300 bg-royalGreen text-warmCream">Hepsi</button>
+      <button onclick="filterCategory('nisan')" class="filter-btn px-5 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider transition-all duration-300 border border-royalGreen/20 text-royalGreen bg-white">Söz & Nişan</button>
+      <button onclick="filterCategory('nikah')" class="filter-btn px-5 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider transition-all duration-300 border border-royalGreen/20 text-royalGreen bg-white">Nikah Hatırası</button>
+      <button onclick="filterCategory('dogum')" class="filter-btn px-5 py-2 rounded-xl text-xs font-semibold uppercase tracking-wider transition-all duration-300 border border-royalGreen/20 text-royalGreen bg-white">Baby Shower</button>
+    </div>
+
+    <!-- Ürün Grid Alanı (Mobilde `grid-cols-2`, PC'de `lg:grid-cols-3`) -->
+    <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-8" id="products-grid">
+      
+      <!-- Ürün 1 -->
+      <div class="product-card bg-white border border-royalGreen/10 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="nisan" data-unit-price="45">
+        <div class="h-36 sm:h-48 md:h-64 relative overflow-hidden">
+          <img src="img/2.jpg" alt="Mühürlü Cam Mum" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-2 left-2 md:top-3 md:left-3 bg-royalGreen/90 text-warmCream px-2.5 py-1 rounded-lg text-[9px] font-bold tracking-widest uppercase">Nişan</span>
+        </div>
+        <div class="p-3 md:p-6 flex flex-col flex-grow space-y-3">
+          <div>
+            <h3 class="font-serif text-xs md:text-base font-bold text-royalGreen line-clamp-1">Mühürlü Cam Koku Mumu</h3>
+            <p class="text-[10px] md:text-xs text-deepText/60 mt-1 font-light line-clamp-2">Altın varaklı ve botanik süslemeli mühürlü tasarım.</p>
+          </div>
+          
+          <div class="pt-2 border-t border-royalGreen/10 flex items-center justify-between">
+            <span class="text-[10px] md:text-xs text-deepText/50">Birim: ₺45.00</span>
+            <span class="text-sm md:text-lg font-bold text-royalGreen">₺<span class="total-price-display">1350</span></span>
+          </div>
+
+          <!-- Miktar ve Sipariş Butonu -->
+          <div class="space-y-2 mt-auto">
+            <div class="flex items-center justify-between border border-royalGreen/20 rounded-xl overflow-hidden bg-softSage/30 h-8 md:h-10">
+              <button onclick="updateQty(this, -5)" class="px-3 h-full hover:bg-softSage text-royalGreen font-bold">-</button>
+              <input type="number" value="30" min="30" readonly class="qty-input w-12 text-center bg-transparent border-none text-xs md:text-sm font-bold text-royalGreen">
+              <button onclick="updateQty(this, 5)" class="px-3 h-full hover:bg-softSage text-royalGreen font-bold">+</button>
+            </div>
+            <button onclick="openOrderModal('Mühürlü Cam Koku Mumu', this)" class="w-full bg-royalGreen hover:bg-bronzeGold text-warmCream hover:text-royalGreen font-semibold text-[9px] md:text-xs uppercase tracking-wider py-2.5 md:py-3.5 rounded-xl transition-all duration-300">
+              Sipariş & Kapora Detayı
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ürün 2 -->
+      <div class="product-card bg-white border border-royalGreen/10 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="nikah" data-unit-price="38.5">
+        <div class="h-36 sm:h-48 md:h-64 relative overflow-hidden">
+          <img src="img/3.jpg" alt="Botanik Cam Kolonya" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-2 left-2 md:top-3 md:left-3 bg-royalGreen/90 text-warmCream px-2.5 py-1 rounded-lg text-[9px] font-bold tracking-widest uppercase">Nikah</span>
+        </div>
+        <div class="p-3 md:p-6 flex flex-col flex-grow space-y-3">
+          <div>
+            <h3 class="font-serif text-xs md:text-base font-bold text-royalGreen line-clamp-1">Tüp Şişe Çiçekli Kolonya</h3>
+            <p class="text-[10px] md:text-xs text-deepText/60 mt-1 font-light line-clamp-2">Gerçek kurutulmuş lavanta ve okaliptüs detaylı.</p>
+          </div>
+          
+          <div class="pt-2 border-t border-royalGreen/10 flex items-center justify-between">
+            <span class="text-[10px] md:text-xs text-deepText/50">Birim: ₺38.50</span>
+            <span class="text-sm md:text-lg font-bold text-royalGreen">₺<span class="total-price-display">1155</span></span>
+          </div>
+
+          <div class="space-y-2 mt-auto">
+            <div class="flex items-center justify-between border border-royalGreen/20 rounded-xl overflow-hidden bg-softSage/30 h-8 md:h-10">
+              <button onclick="updateQty(this, -5)" class="px-3 h-full hover:bg-softSage text-royalGreen font-bold">-</button>
+              <input type="number" value="30" min="30" readonly class="qty-input w-12 text-center bg-transparent border-none text-xs md:text-sm font-bold text-royalGreen">
+              <button onclick="updateQty(this, 5)" class="px-3 h-full hover:bg-softSage text-royalGreen font-bold">+</button>
+            </div>
+            <button onclick="openOrderModal('Tüp Şişe Çiçekli Kolonya', this)" class="w-full bg-royalGreen hover:bg-bronzeGold text-warmCream hover:text-royalGreen font-semibold text-[9px] md:text-xs uppercase tracking-wider py-2.5 md:py-3.5 rounded-xl transition-all duration-300">
+              Sipariş & Kapora Detayı
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ürün 3 -->
+      <div class="product-card bg-white border border-royalGreen/10 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="dogum" data-unit-price="42">
+        <div class="h-36 sm:h-48 md:h-64 relative overflow-hidden">
+          <img src="img/4.jpg" alt="Ahşap Magnet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-2 left-2 md:top-3 md:left-3 bg-royalGreen/90 text-warmCream px-2.5 py-1 rounded-lg text-[9px] font-bold tracking-widest uppercase">Doğum</span>
+        </div>
+        <div class="p-3 md:p-6 flex flex-col flex-grow space-y-3">
+          <div>
+            <h3 class="font-serif text-xs md:text-base font-bold text-royalGreen line-clamp-1">Ahşap İsimli Doğum Magneti</h3>
+            <p class="text-[10px] md:text-xs text-deepText/60 mt-1 font-light line-clamp-2">Lazer kazımalı özel isim ve tarih detaylı ahşap magnet.</p>
+          </div>
+          
+          <div class="pt-2 border-t border-royalGreen/10 flex items-center justify-between">
+            <span class="text-[10px] md:text-xs text-deepText/50">Birim: ₺42.00</span>
+            <span class="text-sm md:text-lg font-bold text-royalGreen">₺<span class="total-price-display">1260</span></span>
+          </div>
+
+          <div class="space-y-2 mt-auto">
+            <div class="flex items-center justify-between border border-royalGreen/20 rounded-xl overflow-hidden bg-softSage/30 h-8 md:h-10">
+              <button onclick="updateQty(this, -5)" class="px-3 h-full hover:bg-softSage text-royalGreen font-bold">-</button>
+              <input type="number" value="30" min="30" readonly class="qty-input w-12 text-center bg-transparent border-none text-xs md:text-sm font-bold text-royalGreen">
+              <button onclick="updateQty(this, 5)" class="px-3 h-full hover:bg-softSage text-royalGreen font-bold">+</button>
+            </div>
+            <button onclick="openOrderModal('Ahşap İsimli Doğum Magneti', this)" class="w-full bg-royalGreen hover:bg-bronzeGold text-warmCream hover:text-royalGreen font-semibold text-[9px] md:text-xs uppercase tracking-wider py-2.5 md:py-3.5 rounded-xl transition-all duration-300">
+              Sipariş & Kapora Detayı
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ürün 4 -->
+      <div class="product-card bg-white border border-royalGreen/10 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="nisan" data-unit-price="48">
+        <div class="h-36 sm:h-48 md:h-64 relative overflow-hidden">
+          <img src="img/5.jpg" alt="Altın Detaylı Parfüm" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <span class="absolute top-2 left-2 md:top-3 md:left-3 bg-royalGreen/90 text-warmCream px-2.5 py-1 rounded-lg text-[9px] font-bold tracking-widest uppercase">Nişan</span>
+        </div>
+        <div class="p-3 md:p-6 flex flex-col flex-grow space-y-3">
+          <div>
+            <h3 class="font-serif text-xs md:text-base font-bold text-royalGreen line-clamp-1">Altın Varaklı Cep Parfümü</h3>
+            <p class="text-[10px] md:text-xs text-deepText/60 mt-1 font-light line-clamp-2">Özel kartelasında kişiye özel isim baskılı hediyelik.</p>
+          </div>
+          
+          <div class="pt-2 border-t border-royalGreen/10 flex items-center justify-between">
+            <span class="text-[10px] md:text-xs text-deepText/50">Birim: ₺48.00</span>
+            <span class="text-sm md:text-lg font-bold text-royalGreen">₺<span class="total-price-display">1440</span></span>
+          </div>
+
+          <div class="space-y-2 mt-auto">
+            <div class="flex items-center justify-between border border-royalGreen/20 rounded-xl overflow-hidden bg-softSage/30 h-8 md:h-10">
+              <button onclick="updateQty(this, -5)" class="px-3 h-full hover:bg-softSage text-royalGreen font-bold">-</button>
+              <input type="number" value="30" min="30" readonly class="qty-input w-12 text-center bg-transparent border-none text-xs md:text-sm font-bold text-royalGreen">
+              <button onclick="updateQty(this, 5)" class="px-3 h-full hover:bg-softSage text-royalGreen font-bold">+</button>
+            </div>
+            <button onclick="openOrderModal('Altın Varaklı Cep Parfümü', this)" class="w-full bg-royalGreen hover:bg-bronzeGold text-warmCream hover:text-royalGreen font-semibold text-[9px] md:text-xs uppercase tracking-wider py-2.5 md:py-3.5 rounded-xl transition-all duration-300">
+              Sipariş & Kapora Detayı
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+<!-- ========================================================================= -->
+<!-- SIKÇA SORULAN SORULAR (SSS) BÖLÜMÜ -->
+<!-- ========================================================================= -->
+<section id="sss" class="py-16 md:py-24 px-4 md:px-8 bg-softSage/40 border-t border-b border-royalGreen/10">
+  <div class="max-w-4xl mx-auto space-y-10">
+    
+    <!-- Başlık -->
+    <div class="text-center space-y-3">
+      <span class="text-[10px] md:text-xs font-bold tracking-widest text-bronzeGold uppercase block">Merak Edilenler</span>
+      <h2 class="font-serif text-2xl md:text-4xl font-bold text-royalGreen">Sıkça Sorulan Sorular</h2>
+      <div class="w-16 h-[2px] bg-bronzeGold mx-auto mt-2"></div>
+    </div>
+
+    <!-- Accordion Listesi -->
+    <div class="space-y-4">
+      
+      <!-- Soru 1 -->
+      <div class="faq-item bg-white border border-royalGreen/10 rounded-2xl overflow-hidden transition-all duration-300">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-serif font-semibold text-royalGreen text-sm md:text-base flex items-center justify-between gap-4">
+          <span>Minimum sipariş adedi nedir?</span>
+          <i class="fa-solid fa-chevron-down text-bronzeGold transition-transform duration-300 text-xs"></i>
+        </button>
+        <div class="faq-answer hidden px-5 pb-5 text-xs md:text-sm text-deepText/75 font-light leading-relaxed border-t border-royalGreen/5 pt-3">
+          Atölyemizde kişiye özel konsept tasarımlar hazırlandığı için minimum sipariş miktarı <strong>30 adettir</strong>.
+        </div>
+      </div>
+
+      <!-- Soru 2 -->
+      <div class="faq-item bg-white border border-royalGreen/10 rounded-2xl overflow-hidden transition-all duration-300">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-serif font-semibold text-royalGreen text-sm md:text-base flex items-center justify-between gap-4">
+          <span>Ödeme ve kapora süreci nasıl işliyor?</span>
+          <i class="fa-solid fa-chevron-down text-bronzeGold transition-transform duration-300 text-xs"></i>
+        </button>
+        <div class="faq-answer hidden px-5 pb-5 text-xs md:text-sm text-deepText/75 font-light leading-relaxed border-t border-royalGreen/5 pt-3">
+          Tasarımınızın hazırlanması ve malzemelerin temini için sipariş anında <strong>%50 kapora</strong> ödemesi alınır. Kalan tutar ürünleriniz tamamlanıp kargoya verilmeden önce tahsil edilir.
+        </div>
+      </div>
+
+      <!-- Soru 3 -->
+      <div class="faq-item bg-white border border-royalGreen/10 rounded-2xl overflow-hidden transition-all duration-300">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-serif font-semibold text-royalGreen text-sm md:text-base flex items-center justify-between gap-4">
+          <span>Siparişlerim ne kadar sürede teslim edilir?</span>
+          <i class="fa-solid fa-chevron-down text-bronzeGold transition-transform duration-300 text-xs"></i>
+        </button>
+        <div class="faq-answer hidden px-5 pb-5 text-xs md:text-sm text-deepText/75 font-light leading-relaxed border-t border-royalGreen/5 pt-3">
+          El emeği hazırlanan siparişleriniz yoğunluğa ve adet miktarına bağlı olarak ortalama <strong>7 - 12 iş günü</strong> içerisinde özenle paketlenip kargoya teslim edilmektedir.
+        </div>
+      </div>
+
+      <!-- Soru 4 -->
+      <div class="faq-item bg-white border border-royalGreen/10 rounded-2xl overflow-hidden transition-all duration-300">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-serif font-semibold text-royalGreen text-sm md:text-base flex items-center justify-between gap-4">
+          <span>Kargo ücreti ne kadar?</span>
+          <i class="fa-solid fa-chevron-down text-bronzeGold transition-transform duration-300 text-xs"></i>
+        </button>
+        <div class="faq-answer hidden px-5 pb-5 text-xs md:text-sm text-deepText/75 font-light leading-relaxed border-t border-royalGreen/5 pt-3">
+          <strong>100 adet ve üzeri</strong> siparişlerinizde kargo tarafımızdan karşılanır (Ücretsiz Kargo). 100 adet altındaki siparişlerde kargo ücreti alıcıya aittir.
+        </div>
+      </div>
+
+      <!-- Soru 5 -->
+      <div class="faq-item bg-white border border-royalGreen/10 rounded-2xl overflow-hidden transition-all duration-300">
+        <button onclick="toggleFaq(this)" class="w-full p-5 text-left font-serif font-semibold text-royalGreen text-sm md:text-base flex items-center justify-between gap-4">
+          <span>Ürünlerde kişiselleştirme (isim, tarih vb.) yapabiliyor muyuz?</span>
+          <i class="fa-solid fa-chevron-down text-bronzeGold transition-transform duration-300 text-xs"></i>
+        </button>
+        <div class="faq-answer hidden px-5 pb-5 text-xs md:text-sm text-deepText/75 font-light leading-relaxed border-t border-royalGreen/5 pt-3">
+          Evet! Tüm ürünlerimizde isim, tarih, yazı, etiket/mühür rengi ve konsept detayları tamamen sizin isteğinize göre kişiselleştirilmektedir.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- FOOTER & REKLAM İMZA -->
+  <footer class="bg-royalGreen text-warmCream/80 text-xs py-8 px-4 border-t border-bronzeGold/20 text-center">
+    <div class="flex justify-center gap-6 mb-4 text-base">
+      <a href="https://wa.me/905555555555" target="_blank" class="hover:text-bronzeGold transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com" target="_blank" class="hover:text-bronzeGold transition-colors"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <p>&copy; 2026 Maison de Verda Studio. Tüm Hakları Saklıdır.</p>
+    
+    <!-- GELİŞTİRİCİ İMZA VE REKLAM ALANI -->
+    <p class="text-bronzeGold mt-2 font-medium tracking-wider text-[11px]">
+      Web Tasarım & Yazılım: <a href="https://github.com/merveayliz" target="_blank" class="underline hover:text-warmCream transition-colors">aylizdeveloper</a> ✦
+    </p>
+  </footer>
+
+  <!-- DİNAMİK KAPORA & WHATSAPP MODALI -->
+  <div id="order-modal" class="fixed inset-0 z-50 bg-royalGreen/80 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-4">
+    <div class="bg-warmCream border border-bronzeGold/40 rounded-3xl w-full max-w-lg overflow-hidden shadow-2xl transform scale-95 transition-transform duration-300 max-h-[90vh] flex flex-col">
+      
+      <!-- Modal Header -->
+      <div class="bg-royalGreen p-6 text-warmCream relative shrink-0">
+        <h3 class="font-serif text-lg font-bold tracking-wide text-bronzeGold">Sipariş & Kapora Hesap Kartı</h3>
+        <p class="text-xs text-softSage font-light mt-1" id="modal-product-title">Seçilen Ürün Bilgisi</p>
+        <button onclick="closeOrderModal()" class="absolute top-5 right-5 text-warmCream/70 hover:text-warmCream text-lg transition-colors"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-5 overflow-y-auto">
+        
+        <!-- DİNAMİK TUTAR VE KAPORA ÖZET KUTUSU -->
+        <div class="bg-softSage/60 border border-royalGreen/20 rounded-2xl p-4 space-y-2">
+          <div class="flex justify-between items-center text-xs text-royalGreen pb-1 border-b border-royalGreen/10">
+            <span>Sipariş Adedi:</span>
+            <span class="font-bold text-sm" id="modal-qty-display">0 Adet</span>
+          </div>
+          <div class="flex justify-between items-center text-xs text-royalGreen pb-1 border-b border-royalGreen/10">
+            <span>Toplam Tutar:</span>
+            <span class="font-bold text-sm" id="modal-total-display">₺0.00</span>
+          </div>
+          <div class="flex justify-between items-center text-xs text-royalGreen pt-1 font-bold">
+            <span class="text-bronzeGold font-serif">Ödenecek %50 Kapora Tutarı:</span>
+            <span class="text-base text-royalGreen bg-bronzeGold/20 px-2 py-0.5 rounded-md" id="modal-deposit-display">₺0.00</span>
+          </div>
+        </div>
+
+        <!-- BANKA BİLGİSİ -->
+        <div class="bg-white border border-royalGreen/10 rounded-2xl p-4 text-xs space-y-1.5 text-deepText">
+          <p class="font-bold text-royalGreen flex items-center gap-2 mb-2"><i class="fa-solid fa-building-columns text-bronzeGold"></i> Kapora Ödemesi İçin IBAN</p>
+          <p><strong>Banka:</strong> Garanti BBVA</p>
+          <p><strong>Alıcı:</strong> Maison de Verda Studio</p>
+          <div class="flex items-center justify-between bg-softSage/40 p-2 rounded-lg font-mono text-[11px] mt-1 border border-royalGreen/10">
+            <span>TR00 0006 2000 0000 0000 0000 00</span>
+            <i class="fa-regular fa-copy text-bronzeGold cursor-pointer" onclick="navigator.clipboard.writeText('TR00 0006 2000 0000 0000 0000 00')" title="Kopyala"></i>
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <form id="whatsapp-order-form" onsubmit="submitOrder(event)" class="space-y-3.5">
+          <div>
+            <label class="block text-[10px] font-bold text-royalGreen uppercase tracking-wider mb-1">Müşteri Ad-Soyad</label>
+            <input type="text" id="cust-name" required class="w-full px-4 py-2.5 rounded-xl border border-royalGreen/20 bg-white text-xs focus:outline-none focus:border-bronzeGold">
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold text-royalGreen uppercase tracking-wider mb-1">Dekont Sahibi Ad-Soyad</label>
+            <input type="text" id="cust-payment" required class="w-full px-4 py-2.5 rounded-xl border border-royalGreen/20 bg-white text-xs focus:outline-none focus:border-bronzeGold">
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold text-royalGreen uppercase tracking-wider mb-1">Kargo Adresi & Özel İstekler</label>
+            <textarea id="cust-address" required rows="2" class="w-full px-4 py-2.5 rounded-xl border border-royalGreen/20 bg-white text-xs focus:outline-none focus:border-bronzeGold resize-none"></textarea>
+          </div>
+          
+          <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs uppercase tracking-wider py-3.5 rounded-xl shadow-lg transition-all duration-300 flex items-center justify-center gap-2 mt-2">
+            <i class="fa-brands fa-whatsapp text-base"></i> Sipariş & Kapora Bilgisini İlet
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT & DİNAMİK HESAPLAMA MANTIĞI -->
+  <script>
+    let currentOrder = { name: '', qty: 30, unitPrice: 0, total: 0, deposit: 0 };
+    const SHOP_PHONE = "905555555555";
+
+    // Sayfa Yüklendiğinde Fiyatları Hesapla
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.product-card').forEach(card => {
+        calculateCardTotal(card);
+      });
+    });
+
+    // Miktar Güncelleme (+ / -) Ve Canlı Hesaplama
+    function updateQty(btn, change) {
+      const card = btn.closest('.product-card');
+      const input = card.querySelector('.qty-input');
+      let currentVal = parseInt(input.value) || 30;
+      
+      currentVal += change;
+      if (currentVal < 30) currentVal = 30; // Minimum 30 Adet
+      
+      input.value = currentVal;
+      calculateCardTotal(card);
+    }
+
+    // Kart Üzerindeki Toplam Fiyatı Canlı Güncelleme
+    function calculateCardTotal(card) {
+      const unitPrice = parseFloat(card.getAttribute('data-unit-price')) || 0;
+      const qty = parseInt(card.querySelector('.qty-input').value) || 30;
+      const total = unitPrice * qty;
+      
+      card.querySelector('.total-price-display').innerText = total.toLocaleString('tr-TR', { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+    }
+
+    // Modal Açma ve Kapora Bilgilerini Dinamik Hesaplama
+    function openOrderModal(pName, btn) {
+      const card = btn.closest('.product-card');
+      const unitPrice = parseFloat(card.getAttribute('data-unit-price')) || 0;
+      const qty = parseInt(card.querySelector('.qty-input').value) || 30;
+      const total = unitPrice * qty;
+      const deposit = total / 2; // %50 Kapora Hesaplama
+
+      currentOrder = { name: pName, qty: qty, unitPrice: unitPrice, total: total, deposit: deposit };
+
+      document.getElementById('modal-product-title').innerText = pName;
+      document.getElementById('modal-qty-display').innerText = `${qty} Adet`;
+      document.getElementById('modal-total-display').innerText = `₺${total.toLocaleString('tr-TR')}`;
+      document.getElementById('modal-deposit-display').innerText = `₺${deposit.toLocaleString('tr-TR')}`;
+
+      const modal = document.getElementById('order-modal');
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      modal.querySelector('.bg-warmCream').classList.remove('scale-95');
+      modal.querySelector('.bg-warmCream').classList.add('scale-100');
+    }
+
+    function closeOrderModal() {
+      const modal = document.getElementById('order-modal');
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      modal.querySelector('.bg-warmCream').classList.remove('scale-100');
+      modal.querySelector('.bg-warmCream').classList.add('scale-95');
+      document.getElementById('whatsapp-order-form').reset();
+    }
+
+    // Navbar Scroll Efekti
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('main-navbar');
+      const container = document.getElementById('navbar-container');
+      
+      if (window.scrollY > 50) {
+        navbar.classList.remove('top-8');
+        navbar.classList.add('top-0', 'px-0');
+        container.classList.remove('rounded-2xl', 'bg-warmCream/70');
+        container.classList.add('rounded-none', 'bg-warmCream/95', 'border-x-0', 'border-t-0', 'py-4');
+      } else {
+        navbar.classList.remove('top-0', 'px-0');
+        navbar.classList.add('top-8');
+        container.classList.remove('rounded-none', 'bg-warmCream/95', 'border-x-0', 'border-t-0', 'py-4');
+        container.classList.add('rounded-2xl', 'bg-warmCream/70');
+      }
+    });
+
+    // Kategori Filtreleme
+    function filterCategory(cat) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-royalGreen', 'text-warmCream', 'active');
+        btn.classList.add('bg-white', 'text-royalGreen');
+      });
+      event.currentTarget.classList.remove('bg-white', 'text-royalGreen');
+      event.currentTarget.classList.add('bg-royalGreen', 'text-warmCream', 'active');
+
+      const cards = document.querySelectorAll('.product-card');
+      cards.forEach(card => {
+        if (cat === 'hepsi' || card.getAttribute('data-category') === cat) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // WhatsApp'a Otomatik İletme
+    function submitOrder(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('cust-name').value.trim();
+      const paymentHolder = document.getElementById('cust-payment').value.trim();
+      const address = document.getElementById('cust-address').value.trim();
+
+      const messageText = `Merhaba Maison de Verda! ${currentOrder.name} tasarımınızdan ${currentOrder.qty} adet sipariş vermek istiyorum.\n\n` +
+                          ` Toplam Tutar: ₺${currentOrder.total.toLocaleString('tr-TR')}\n` +
+                          ` Ödenmesi Gereken %50 Kapora: ₺${currentOrder.deposit.toLocaleString('tr-TR')}\n\n` +
+                          `Dekont Sahibi: ${paymentHolder}\n` +
+                          `Müşteri Bilgileri: ${name}\n` +
+                          `Adres/Not: ${address}\n\n` +
+                          `Kapora ödememi gerçekleştirdim, siparişin onaylanmasını rica ederim.`;
+
+      const encodedMessage = encodeURIComponent(messageText);
+      window.open(`https://wa.me/${SHOP_PHONE}?text=${encodedMessage}`, '_blank');
+      closeOrderModal();
+    }
+
+    // YER: <script> etiketinin en alt kısımlarına
+// SSS Accordion Açma / Kapama Fonksiyonu
+function toggleFaq(button) {
+  const answer = button.nextElementSibling;
+  const icon = button.querySelector('i');
+  
+  // Tıklanan cevabın görünürlüğünü değiştir
+  answer.classList.toggle('hidden');
+  
+  // Ok simgesini döndür
+  if (answer.classList.contains('hidden')) {
+    icon.style.transform = 'rotate(0deg)';
+  } else {
+    icon.style.transform = 'rotate(180deg)';
+  }
+}
+
+  </script>
+</body>
+</html>
